@@ -20,7 +20,7 @@ One process. Callers present a lab bearer token. The ledger remembers a successf
 
 ![Request flow and reason codes](docs/diagrams/request-flow.svg)
 
-The supplemental Mermaid graph, with node ids that GitHub accepts, is in [`docs/architecture.md`](docs/architecture.md). The pictures above are the ones to read. They carry no timings.
+A hand-drawn overview of the same process is in [`docs/architecture.md`](docs/architecture.md). The pictures above are the ones to read. They carry no timings.
 
 ## Features
 
