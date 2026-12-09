@@ -77,6 +77,7 @@ func Start(ctx context.Context) (*Store, error) {
 			return nil, err
 		}
 		cfg := embeddedpostgres.DefaultConfig().
+			Version(embeddedpostgres.PostgresVersion("18.7.0")).
 			Username("lab").
 			Password("lab").
 			Database("labdb").
