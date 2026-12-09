@@ -1,7 +1,5 @@
 # AI SDLC evidence
 
-This repository was written in a Grok Build session. Claude Code was not used.
-
 ## What was reviewed
 
 - Pool admission, backpressure, deadline, and shutdown.
