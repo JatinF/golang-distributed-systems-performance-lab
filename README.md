@@ -126,6 +126,14 @@ miniredis is an in-process Redis protocol server. The embedded NATS process is o
 
 A full distinction between what ran and what stayed `not-run` is in [`docs/limitations.md`](docs/limitations.md).
 
+### To reach GO
+
+Each item is a gate this repository has not passed yet. Tick it only with a recorded run.
+
+- [ ] Run against a managed PostgreSQL, a real Redis and a three-node NATS cluster.
+- [ ] Use an external OIDC provider instead of the lab JWT.
+- [ ] Repeat the benchmarks across more than one host.
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
