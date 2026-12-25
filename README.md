@@ -41,7 +41,7 @@ A hand-drawn overview of the same process is in [`docs/architecture.md`](docs/ar
 
 ## Prerequisites
 
-- Go 1.26.4. `go.mod` says `go 1.26.4`.
+- Go 1.26.12. `go.mod` says `go 1.26.12`. The recorded benchmark ran on go1.26.4.
 - A writable temp directory. Embedded PostgreSQL unpacks into a per-start runtime directory and shares a download cache at `syn-perf-lab-pg-cache` under the temp dir. The first start downloads PostgreSQL binaries. That download is the database distribution, not a connection to a remote lab database.
 - No Docker, kubectl, Redis, NATS, or PostgreSQL install is required for `go test` or `go run ./cmd/lab bench`.
 

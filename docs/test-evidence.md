@@ -96,7 +96,7 @@ Short form of that JSON: price `none`, zero rows with `failed: true`, saturated 
 
 The workflow files are `.github/workflows/ci.yml` and `.github/workflows/security.yml`.
 
-- CI: `ubuntu-24.04`, `actions/checkout@v7`, `actions/setup-go@v7` with Go 1.26.4, `go test -race -count=1 ./... -timeout 600s`, `go vet ./...`, `go build -o bin/ ./cmd/...`, and a separate job that runs `docker build`.
+- CI: `ubuntu-24.04`, `actions/checkout@v7`, `actions/setup-go@v7` with Go 1.26.12, `go test -race -count=1 ./... -timeout 600s`, `go vet ./...`, `go build -o bin/ ./cmd/...`, and a separate job that runs `docker build`.
 - Security: `actions/setup-python@v6` with Python 3.12 and `python scripts/reject_private_keys.py`.
 
 Those jobs are not evidence until they finish. Annotation lists are read from the check-run API. An empty list is claimed only when that API returns `[]`. The workstation benchmark is not part of either workflow.
